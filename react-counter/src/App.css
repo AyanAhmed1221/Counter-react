@@ -1,0 +1,35 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #282c34;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+  margin-bottom: 20px;
+}
+#counters{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  background-color: #3b3f47;
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+#counters button{
+  padding: 5px 20px;
+  font-size: 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
